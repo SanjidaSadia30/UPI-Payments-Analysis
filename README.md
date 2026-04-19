@@ -1,5 +1,7 @@
 # UPI Payments Analysis
 
+![TABLEAU](https://img.shields.io/badge/TABLEAU-E97627?style=for-the-badge&logoColor=white)
+
 An interactive Tableau dashboard analyzing **20,000 UPI transactions** across India in 2024 — covering payment behavior, merchant trends, city-wise volume, and demographic insights.
 
 ---
